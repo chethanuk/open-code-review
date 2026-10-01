@@ -231,6 +231,11 @@ func TestResolve_DefaultRules(t *testing.T) {
 		{"contracts/amm/Move.toml", "Move Package Manifest"},
 		{"config/prod.dhall", "Integrity Hashes"},
 		{"schemas/package.dhall", "Integrity Hashes"},
+		{"arch/arm64/kernel/entry.S", "Calling Convention and Register Use"},
+		{"arch/arm64/kernel/head.s", "Calling Convention and Register Use"},
+		{"board/link.ld", "Memory Regions and Placement"},
+		{"arch/arm64/kernel/vmlinux.lds.S", "Memory Regions and Placement"},
+		{"board/LINK.LDS", "Memory Regions and Placement"},
 	}
 
 	for _, tt := range tests {
