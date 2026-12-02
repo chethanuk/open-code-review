@@ -231,6 +231,9 @@ func TestResolve_DefaultRules(t *testing.T) {
 		{"contracts/amm/Move.toml", "Move Package Manifest"},
 		{"config/prod.dhall", "Integrity Hashes"},
 		{"schemas/package.dhall", "Integrity Hashes"},
+		{"arch/arm64/boot/dts/vendor/board.dts", "Node Addressing"},
+		{"arch/arm64/boot/dts/vendor/soc.dtsi", "Node Addressing"},
+		{"arch/arm64/boot/dts/vendor/BOARD.DTS", "Node Addressing"},
 	}
 
 	for _, tt := range tests {
