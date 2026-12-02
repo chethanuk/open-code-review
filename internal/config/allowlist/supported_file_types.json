@@ -142,5 +142,8 @@
   ".cljc",
   ".edn",
   ".move",
-  ".dhall"
+  ".dhall",
+  ".s",
+  ".ld",
+  ".lds"
 ]

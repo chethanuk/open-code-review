@@ -392,6 +392,9 @@ matching order:
 | `**/*.{ps1,psm1,psd1}`                          | `powershell.md` — PowerShell scripts, modules, and data/manifest files.                               |
 | `**/*.{clj,cljs,cljc,edn}`                      | `clojure.md` — Clojure / ClojureScript source and EDN data. |
 | `**/*.sql`                                      | `sql.md` — SQL migrations and queries. |
+| `**/*.{ld,lds}`                     | `linker_script.md` — GNU linker script (also `.lds.S`).                                               |
+| `**/*[.]lds.s`                      | `linker_script.md` — GNU linker script (also `.lds.S`).                                               |
+| `**/*.s`                            | `asm.md` — Assembly (`.s`, `.S`).                                                                     |
 | _(fallback)_                                    | `default.md`                                                                                          |
 
 The resolved rule body becomes the `{{system_rule}}` placeholder in the
