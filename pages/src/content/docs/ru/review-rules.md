@@ -391,6 +391,7 @@ OCR использует [`bmatcuk/doublestar/v4`](https://pkg.go.dev/github.com
 | `**/*.{clj,cljs,cljc,edn}`                      | `clojure.md` — исходный код Clojure / ClojureScript и данные EDN. |
 | `**/*.sql`                                      | `sql.md` — SQL-миграции и запросы. |
 | `**/*.{ld,lds}`                     | `linker_script.md` — скрипты компоновщика GNU (включая `.lds.S`).                                |
+| `**/*[.]lds.s`                      | `linker_script.md` — скрипты компоновщика GNU (включая `.lds.S`).                                |
 | `**/*.s`                            | `asm.md` — ассемблер (`.s`, `.S`).                                                               |
 | _(fallback)_                                    | `default.md`                                                                                     |
 

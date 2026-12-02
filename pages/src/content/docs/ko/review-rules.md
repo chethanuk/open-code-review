@@ -372,6 +372,7 @@ OCR은 [`bmatcuk/doublestar/v4`](https://pkg.go.dev/github.com/bmatcuk/doublesta
 | `**/*.{clj,cljs,cljc,edn}`                      | `clojure.md` — Clojure / ClojureScript 소스 코드 및 EDN 데이터. |
 | `**/*.sql`                                      | `sql.md` — SQL 마이그레이션 및 쿼리. |
 | `**/*.{ld,lds}`                     | `linker_script.md` — GNU 링커 스크립트 (`.lds.S` 포함).                          |
+| `**/*[.]lds.s`                      | `linker_script.md` — GNU 링커 스크립트 (`.lds.S` 포함).                          |
 | `**/*.s`                            | `asm.md` — 어셈블리 (`.s`, `.S`).                                                |
 | _(대체값)_                                      | `default.md`                                                                     |
 

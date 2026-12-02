@@ -323,6 +323,7 @@ OCR は [`bmatcuk/doublestar/v4`](https://pkg.go.dev/github.com/bmatcuk/doublest
 | `**/*.{clj,cljs,cljc,edn}`                      | `clojure.md`: Clojure / ClojureScript ソースコードと EDN データ。 |
 | `**/*.sql`                                      | `sql.md`: SQL マイグレーションとクエリ。 |
 | `**/*.{ld,lds}`                     | `linker_script.md`: GNU リンカスクリプト（`.lds.S` を含む）。                                   |
+| `**/*[.]lds.s`                      | `linker_script.md`: GNU リンカスクリプト（`.lds.S` を含む）。                                   |
 | `**/*.s`                            | `asm.md`: アセンブリ（`.s`、`.S`）。                                                            |
 | _(fallback)_                                    | `default.md`                                                                                    |
 

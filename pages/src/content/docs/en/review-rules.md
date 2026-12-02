@@ -393,6 +393,7 @@ matching order:
 | `**/*.{clj,cljs,cljc,edn}`                      | `clojure.md` — Clojure / ClojureScript source and EDN data. |
 | `**/*.sql`                                      | `sql.md` — SQL migrations and queries. |
 | `**/*.{ld,lds}`                     | `linker_script.md` — GNU linker script (also `.lds.S`).                                               |
+| `**/*[.]lds.s`                      | `linker_script.md` — GNU linker script (also `.lds.S`).                                               |
 | `**/*.s`                            | `asm.md` — Assembly (`.s`, `.S`).                                                                     |
 | _(fallback)_                                    | `default.md`                                                                                          |
 
